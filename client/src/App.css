@@ -1,0 +1,185 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #91b6b4;
+  padding: 40px 0;
+}
+
+.blog-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+form {
+  max-width: 500px;
+  margin: 0 auto 40px auto;
+  background: #ffffffd9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+form input[type="text"],
+form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+form button {
+    margin-bottom: 20px;
+}
+
+.inline-row {
+    display:flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.inline-row textarea {
+    flex: 2;
+    min-height: 100px;
+}
+.inline-row input[type="text"] {
+    flex: 1;
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-row textarea,
+    .form-row input[type="text"] {
+        width: 100%;
+    }
+}
+
+textarea {
+    flex: 2;
+    min-height: 80px;
+}
+
+input, textarea {
+  width: 300px;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+button {
+  padding: 6px 12px;
+  background: #b06342;
+  border: none;
+  color: rgb(255, 243, 236);
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #673826;
+}
+
+.post {
+  background: #f8fdfa;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.post-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.post-actions form {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .post-actions {
+        justify-content: center;
+    }
+
+    .post-actions button {
+        margin-top: 10px;
+        width: 35%;
+        min-width: 80px;
+    }
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #203538;
+}
+
+button {
+  font-weight: 600;
+  transition: background 0.2s ease-in-out;
+}
+
+.new-post-box {
+  margin-bottom: 40px;
+}
+
+.user-status {
+  display: block;
+  text-align: right;
+  margin-bottom: 10px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #203538;     
+  opacity: 0.85;        
+}
+
+.user-status span {
+  color: #b06342;
+  font-weight: 600;
+}
+
+nav {
+  background-color: #88a5a3;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.user-controls {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.signout-btn {
+  background-color: #b06342;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease-in-out;
+}
+
+.signout-btn:hover {
+  background-color: #673826;
+}
+
+.not-signed-in {
+  color: #203538;
+  opacity: 0.8;
+  font-style: italic;
+}
+
+.welcome-text {
+  color: #203538;
+  font-weight: 600;
+}
